@@ -1,4 +1,4 @@
-const demo = document.querySelector('.demo')
+const demo = document.querySelector('.demo:not(.sample)')
 if (demo) {
   demo.hidden = false
   const lights = [...demo.querySelectorAll('.bulbs button')]
