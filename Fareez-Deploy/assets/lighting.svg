@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102965"/><stop offset="1" stop-color="#357ee8"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" opacity=".24"/></pattern>
+<g id="pins"><rect y="0" width="16" height="8" rx="2" fill="#bdd9ff"/><rect y="16" width="16" height="8" rx="2" fill="#bdd9ff"/><rect y="32" width="16" height="8" rx="2" fill="#bdd9ff"/><rect y="48" width="16" height="8" rx="2" fill="#bdd9ff"/><rect y="64" width="16" height="8" rx="2" fill="#bdd9ff"/><rect y="80" width="16" height="8" rx="2" fill="#bdd9ff"/><rect y="96" width="16" height="8" rx="2" fill="#bdd9ff"/><rect y="112" width="16" height="8" rx="2" fill="#bdd9ff"/><rect y="128" width="16" height="8" rx="2" fill="#bdd9ff"/><rect y="144" width="16" height="8" rx="2" fill="#bdd9ff"/><rect y="160" width="16" height="8" rx="2" fill="#bdd9ff"/><rect y="176" width="16" height="8" rx="2" fill="#bdd9ff"/></g>
+<g id="bulb" stroke="currentColor" stroke-width="4" fill="none"><path d="M-8 12C-8 2 -18 1 -18 -10a18 18 0 1 1 36 0C18 1 8 2 8 12Z" fill="currentColor"/><path d="M-8 19H8M-5 26H5"/></g></defs>
+<rect width="800" height="560" fill="url(#bg)"/><rect width="800" height="560" fill="url(#grid)"/>
+<g font-family="Arial" fill="white">
+<g transform="translate(130 47) rotate(-8 122 230)">
+<rect width="246" height="474" rx="39" fill="#081127" stroke="#b6cff9" stroke-width="4"/>
+<rect x="10" y="10" width="226" height="454" rx="32" fill="#172443"/>
+<rect x="81" y="17" width="84" height="19" rx="10" fill="#050b1a"/>
+<text x="26" y="80" font-weight="bold" font-size="26">My lights</text>
+<g transform="translate(24 104)"><rect width="94" height="124" rx="14" fill="#4188fb"/><use href="#bulb" x="47" y="44" color="#fff"/><text x="47" y="100" text-anchor="middle" font-size="18">Light 1</text></g><g transform="translate(127 104)"><rect width="94" height="124" rx="14" fill="#25355a"/><use href="#bulb" x="47" y="44" color="#8599ba"/><text x="47" y="100" text-anchor="middle" font-size="18">Light 2</text></g><g transform="translate(24 240)"><rect width="94" height="124" rx="14" fill="#4188fb"/><use href="#bulb" x="47" y="44" color="#fff"/><text x="47" y="100" text-anchor="middle" font-size="18">Light 3</text></g><g transform="translate(127 240)"><rect width="94" height="124" rx="14" fill="#25355a"/><use href="#bulb" x="47" y="44" color="#8599ba"/><text x="47" y="100" text-anchor="middle" font-size="18">Light 4</text></g>
+<text x="26" y="409" font-size="18">Timer</text><text x="176" y="409" font-size="19">10 s</text><path stroke="white" stroke-width="4" d="M84 450h80"/></g>
+<g transform="translate(546 157) rotate(9 73 130)">
+<rect width="146" height="260" rx="9" fill="#071931" stroke="#a6d1ff" stroke-width="2"/><use href="#pins" x="-8" y="40"/><use href="#pins" x="138" y="40"/>
+<rect x="25" y="59" width="96" height="108" fill="#cbd8e8" rx="4"/><text x="73" y="119" fill="#0c234a" font-size="21" text-anchor="middle">ESP32</text>
+<path d="M33 50V17h12v22h13V17h13v22h13V17h13v22h13V17" stroke="#82b9fc" stroke-width="3" fill="none"/>
+<rect x="51" y="228" width="44" height="36" fill="#d7daef"/><path d="M30 190h22m43 0h22M30 204h22m43 0h22" stroke-width="7" stroke="#7186a3"/><circle cx="73" cy="189" r="6" fill="#5cddff"/></g>
+<path d="M412 254q45 -42 90 0m-74 17q29 -28 58 0m-43 16q14 -14 28 0" fill="none" stroke="white" stroke-width="8" stroke-linecap="round"/><circle cx="457" cy="304" r="5"/></g></svg>
